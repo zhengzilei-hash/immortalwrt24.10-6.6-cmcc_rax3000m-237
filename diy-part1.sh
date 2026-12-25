@@ -20,3 +20,6 @@
 # iStore + nikki feeds
 echo 'src-git kenzok8 https://github.com/kenzok8/openwrt-packages.git;master' >>feeds.conf.default
 echo 'src-git nikki https://github.com/nikkinikki-org/OpenWrt-nikki.git;main' >>feeds.conf.default
+
+# OpenClash feed
+echo 'src-git openclash https://github.com/vernesong/OpenClash.git;master' >>feeds.conf.default
