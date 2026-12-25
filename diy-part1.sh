@@ -20,3 +20,7 @@
 # iStore + nikki feeds
 echo 'src-git kenzok8 https://github.com/kenzok8/openwrt-packages.git;master' >>feeds.conf.default
 echo 'src-git nikki https://github.com/nikkinikki-org/OpenWrt-nikki.git;main' >>feeds.conf.default
+
+# PassWall feeds
+echo 'src-git passwall https://github.com/Openwrt-Passwall/openwrt-passwall.git;main' >>feeds.conf.default
+echo 'src-git passwall_packages https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git;main' >>feeds.conf.default
