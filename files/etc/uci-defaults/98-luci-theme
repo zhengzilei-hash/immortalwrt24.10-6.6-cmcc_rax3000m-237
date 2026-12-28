@@ -1,4 +1,0 @@
-#!/bin/sh
-uci set luci.main.mediaurlbase='/luci-static/argon' 2>/dev/null
-uci commit luci 2>/dev/null
-exit 0

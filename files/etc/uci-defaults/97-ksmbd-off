@@ -1,6 +1,0 @@
-#!/bin/sh
-# 统一由 samba4 提供 SMB 共享（兼容电视 SMB1），ksmbd 不启用，避免争用 445 端口
-[ -x /etc/init.d/ksmbd ] && /etc/init.d/ksmbd disable 2>/dev/null
-uci -q set ksmbd.globals.enabled='0' 2>/dev/null
-uci -q commit ksmbd 2>/dev/null
-exit 0
